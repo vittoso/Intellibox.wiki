@@ -1,5 +1,3 @@
-# **Welcome to the Intellibox Project!**
-
 _The most advanced, fully-featured, autocomplete control for WPF_
 
 **Tip:** See the [Installation Instructions](installation-instructions) and be surprised by how easy the Intellibox is to set up.
