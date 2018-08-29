@@ -1,5 +1,3 @@
-# Getting Started
-
 The first thing you need to do is add a reference to the Intellibox assemlby.
 
 [[/images/addreference.jpg|ALT=addreference.jpg]]
