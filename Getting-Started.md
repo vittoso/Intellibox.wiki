@@ -1,7 +1,7 @@
 The first thing you need to do is add a reference to the Intellibox assemlby.
 
 [[/images/addreference.jpg|ALT=addreference.jpg]]
-addreference.jpg
+
 
 Once you add the reference, the next thing you need to do is create a class and have the class implement the interface as seen in the next example.
 
