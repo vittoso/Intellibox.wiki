@@ -2,9 +2,9 @@
 
 _The most advanced, fully-featured, autocomplete control for WPF_
 
-**Tip:** See the [Installation Instructions](installation-instructions.md) and be surprised by how easy the Intellibox is to set up.
+**Tip:** See the [Installation Instructions](installation-instructions) and be surprised by how easy the Intellibox is to set up.
 
-**Tip:** See the [Getting Started](getting-started.md) section for a step-by-step guide to configuring the Intellibox in your project.
+**Tip:** See the [Getting Started](getting-started) section for a step-by-step guide to configuring the Intellibox in your project.
 ## Benefits and Features
 Using the Intellibox control provides the following advantages:
 
