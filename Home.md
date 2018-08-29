@@ -21,4 +21,4 @@ Using the Intellibox control provides the following advantages:
 ## Sample
 Multi column result search using Linq to Entities against the Northwind database running on Sql Server Compact Edition.
 
-![linqtoentitiesexample.jpg](linqtoentitiesexample.jpg)
+![linqtoentitiesexample.jpg](\images\linqtoentitiesexample.jpg)
